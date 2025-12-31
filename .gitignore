@@ -1,0 +1,11 @@
+# Documents
+Documents/
+Data/
+demo.ipynb
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+weights/
+jupyter notebook/weights/
